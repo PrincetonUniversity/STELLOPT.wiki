@@ -10,21 +10,19 @@ or
 ![\Large f\left(r,\theta,\zeta\right)=\sum~f_{mn}\left(r\right)~sin\left(m\theta+n\zeta\right) . ](https://latex.codecogs.com/svg.latex?f%5cleft%28r%2c%5ctheta%2c%5czeta%5cright%29%3d%5csum~f_%7bmn%7d%5cleft%28r%5cright%29~sin%5cleft%28m%5ctheta%2bn%5czeta%5cright%29%20.)
 
 Here the angle per field period (zeta) has been utilized in place of the total toroidal angle (phi). The two are related by the periodicity of the toroidal domain
-[[math]]
-\zeta=N_{FP}\phi\quad.
-[[math]]
-Finally, it is often more convenient to write the kernel of the trigonometric functions in terms of normalized values instead of radians.
-[[math]]
- u=\frac{\theta}{2\pi}
-[[math]] 
-[[math]]
- v=\frac{\zeta}{2\pi}
-[[math]] 
+
+![\Large \zeta=N_{FP}\phi\quad. ](https://latex.codecogs.com/svg.latex?%5czeta%3dN_%7bFP%7d%5cphi%5cquad.)
+
+Finally, it is often more convenient to write the kernel of the trigonometric functions in terms of normalized values instead of radians:
+
+![\Large u=\frac{\theta}{2\pi} ](https://latex.codecogs.com/svg.latex?u%3d%5cfrac%7b%5ctheta%7d%7b2%5cpi%7d%20%2c)
+
+![\Large v=\frac{\zeta}{2\pi}. ](https://latex.codecogs.com/svg.latex?v%3d%5cfrac%7b%5czeta%7d%7b2%5cpi%7d%20.)
 
 The choice of trigonometric function for a given quantity is determined by the symmetry of the problem. For systems with stellarator symmetry (up-down in the phi=0 plane), the cylindrical radial coordinate (R) has a even symmetry (cosine) while the vertical coordinate (Z) has a odd symmetry (sine). In general, toroidal coordinates do not require this symmetry and quantities are functions of a series of both odd and even coefficients
-[[math]]
- f\left(r,\theta,\zeta\right)=\sum f^C_{mn}\left(r\right) cos\left(m\theta+n\zeta\right)+\sum f^S_{mn}\left(r\right) sin\left(m\theta+n\zeta\right).
-[[math]] 
+
+![\Large f\left(r,\theta,\zeta\right)=\sum f^C_{mn}\left(r\right) cos\left(m\theta+n\zeta\right)+\sum f^S_{mn}\left(r\right) sin\left(m\theta+n\zeta\right). ](https://latex.codecogs.com/svg.latex?f%5cleft%28r%2c%5ctheta%2c%5czeta%5cright%29%3d%5csum%20f%5eC_%7bmn%7d%5cleft%28r%5cright%29%20cos%5cleft%28m%5ctheta%2bn%5czeta%5cright%29%2b%5csum%20f%5eS_%7bmn%7d%5cleft%28r%5cright%29%20sin%5cleft%28m%5ctheta%2bn%5czeta%5cright%29.)
+
 Here the superscripts denote that the coefficients are different values.
 
 There are three choices of kernel. Although they are simply a choice of sign, they have been named after the codes which employ them. Here they are
