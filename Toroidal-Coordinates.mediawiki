@@ -3,16 +3,20 @@
 ==Introduction== 
 In order to represent the fields in a compact form toroidal coordinates are often used. In these coordinates the various coordinates and quantities are represented by periodic functions in the poloidal (theta) and toroidal (phi) directions. This allows the representation of quantities on a given radial surface in terms of trigonometric function (sine and cosine). The choice of radial coordinate can vary, but is almost always normalized to some edge value (say toroidal flux in VMEC). This allows quantities in 3D to be represented by continuous functions in the poloidal and toroidal direction and a discrete set of points in the radial direction. Thus on any radial surface the value of a parameter is known to machine accuracy at any point. Of course the accuracy of this representation is a function of the ability to represent a spatially varying quantity with a truncated trigonometric series. In general any quantity can be represented by
 
-![f1]
+[[math]]
+f\left(r,\theta,\zeta\right)=\sum\limits_{m=0}^M\sum\limits_{n=-N}^N~f_{mn}\left(r\right)~cos\left(m\theta+n\zeta\right)
+[[math]]
 
 or
 
-![f2]
+[[math]]
+f\left(r,\theta,\zeta\right)=\sum~f_{mn}\left(r\right)~sin\left(m\theta+n\zeta\right) .
+[[math]]
 
 Here the angle per field period (zeta) has been utilized in place of the total toroidal angle (phi). The two are related by the periodicity of the toroidal domain
-
-![f3]
-
+[[math]]
+\zeta=N_{FP}\phi\quad.
+[[math]]
 Finally, it is often more convenient to write the kernel of the trigonometric functions in terms of normalized values instead of radians.
 [[math]]
  u=\frac{\theta}{2\pi}
@@ -123,7 +127,3 @@ This vector integrated can be treated as the product of the surface normal vecto
  \vec{N}=\hat{n}\cdot dA.
 [[math]]
 
-
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=f\left(r,\theta,\zeta\right)=\sum_{m=0}^M\sum_{n=-N}^N~f_{mn}\left(r\right)~cos\left(m\theta+n\zeta\right)
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=f\left(r,\theta,\zeta\right)=\sum~f_{mn}\left(r\right)~sin\left(m\theta+n\zeta\right)\quad.
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\zeta=N_{FP}\phi\quad.
