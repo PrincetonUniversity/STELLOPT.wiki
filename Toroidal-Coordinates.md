@@ -1,9 +1,11 @@
+{% include head.html %}
+
 =Toroidal Coordinate Systems= 
 ----
 ==Introduction== 
 In order to represent the fields in a compact form toroidal coordinates are often used. In these coordinates the various coordinates and quantities are represented by periodic functions in the poloidal (theta) and toroidal (phi) directions. This allows the representation of quantities on a given radial surface in terms of trigonometric function (sine and cosine). The choice of radial coordinate can vary, but is almost always normalized to some edge value (say toroidal flux in VMEC). This allows quantities in 3D to be represented by continuous functions in the poloidal and toroidal direction and a discrete set of points in the radial direction. Thus on any radial surface the value of a parameter is known to machine accuracy at any point. Of course the accuracy of this representation is a function of the ability to represent a spatially varying quantity with a truncated trigonometric series. In general any quantity can be represented by
 
-![\Large f\left(r,\theta,\zeta\right)=\sum\limits_{m=0}^M\sum\limits_{n=-N}^N~f_{mn}\left(r\right)~cos\left(m\theta+n\zeta\right)](https://latex.codecogs.com/svg.latex?f%5cleft%28r%2c%5ctheta%2c%5czeta%5cright%29%3d%5csum%5climits_%7bm%3d0%7d%5eM%5csum%5climits_%7bn%3d-N%7d%5eN~f_%7bmn%7d%5cleft%28r%5cright%29~cos%5cleft%28m%5ctheta%2bn%5czeta%5cright%29)
+\[ f\left(r,\theta,\zeta\right)=\sum\limits_{m=0}^M\sum\limits_{n=-N}^N~f_{mn}\left(r\right)~cos\left(m\theta+n\zeta\right) \]
 
 or
 
