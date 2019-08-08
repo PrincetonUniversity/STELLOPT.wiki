@@ -26,11 +26,15 @@ The choice of trigonometric function for a given quantity is determined by the s
 Here the superscripts denote that the coefficients are different values.
 
 There are three choices of kernel. Although they are simply a choice of sign, they have been named after the codes which employ them. Here they are
-|| Name || Convention ||
-|| VMEC || (mu-nv) ||
-|| NESCOIL || (mu+nv) ||
-|| PIES || (nv-mu) ||
+
+| Name    | Convention |
+|---------|------------|
+| VMEC    |    (mu-nv) |
+| NESCOIL |    (mu+nv) |
+| PIES    |    (nv-mu) |
+
 Conversion between these conventions is straightforward. Going from VMEC to NESCOIL simply requires that an array be flipped about the toroidal mode index (n=0), thus n=-n and -n=n (NESCOIL TO VMEC is the same conversion). The VMEC convention is just the negative kernel of the PIES convention, so only the odd (sine) coefficients need be multiplied by -1, remember:
+
 [[math]]
  cos\left(-x)\right)=cos\left(x\right)
 [[math]] 
