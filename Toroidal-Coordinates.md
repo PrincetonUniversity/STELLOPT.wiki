@@ -7,9 +7,7 @@ In order to represent the fields in a compact form toroidal coordinates are ofte
 
 or
 
-[[math]]
-f\left(r,\theta,\zeta\right)=\sum~f_{mn}\left(r\right)~sin\left(m\theta+n\zeta\right) .
-[[math]]
+![\Large f\left(r,\theta,\zeta\right)=\sum~f_{mn}\left(r\right)~sin\left(m\theta+n\zeta\right) . ](https://latex.codecogs.com/svg.latex?f%5cleft%28r%2c%5ctheta%2c%5czeta%5cright%29%3d%5csum~f_%7bmn%7d%5cleft%28r%5cright%29~sin%5cleft%28m%5ctheta%2bn%5czeta%5cright%29%20.)
 
 Here the angle per field period (zeta) has been utilized in place of the total toroidal angle (phi). The two are related by the periodicity of the toroidal domain
 [[math]]
