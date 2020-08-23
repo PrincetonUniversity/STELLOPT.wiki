@@ -21,11 +21,12 @@ A number of namelist entries enable various features of the REGCOIL code. These 
 ! The RMS current density that is desired. 
   REGCOIL_TARGET_VALUE = 2.82e6
 
-!!! For uniform winding surface separations
-!!!  LREGCOIL_WINDING_SURFACE_SEPARATION_OPT = T
-!!!  REGCOIL_WINDING_SURFACE_SEPARATION = 1.0
-!!!  SIGMA_REGCOIL_WINDING_SURFACE_SEPARATION = 1.0
-!!!  TARGET_REGCOIL_CHI2_B = 0.0  SIGMA_REGCOIL_CHI2_B = 1.0  
+! For uniform winding surface separations
+
+!  LREGCOIL_WINDING_SURFACE_SEPARATION_OPT = T
+!  REGCOIL_WINDING_SURFACE_SEPARATION = 1.0
+!  SIGMA_REGCOIL_WINDING_SURFACE_SEPARATION = 1.0
+!  TARGET_REGCOIL_CHI2_B = 0.0  SIGMA_REGCOIL_CHI2_B = 1.0  
 
 
 ! For Fourier-series winding surface
