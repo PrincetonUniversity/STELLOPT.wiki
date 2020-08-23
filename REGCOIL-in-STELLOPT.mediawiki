@@ -101,21 +101,25 @@ A number of namelist entries enable various features of the REGCOIL code. These 
 # Output files
 Depending on the regcoil options chosen, different output files may be generated.
 
-# Visualization
-* MATLAB Tool
-* Other Tools
+* Visualization
+# MATLAB Tool
+# Other Tools
 
-# Examples
+* Examples
 
-* Uniform winding surface separation search
+# Uniform winding surface separation search
 
-* Fourier winding surface optimization
+# Fourier winding surface optimization
 
-* Winding surface + Ballooning stability Simultaneous Search
+# Winding surface + Ballooning stability Simultaneous Search
 
-# References
-* REGCOIL
-* BOOTSJ
-* BOOZ_XFORM
-* COBRA_VMEC
+* References
+# REGCOIL
+# BOOTSJ
+# BOOZ_XFORM
+# COBRA_VMEC
+
+* The complete set of STELLOPT variables that are related to REGCOIL are given here:
+
+* In some instance, additional input files are needed.
 
