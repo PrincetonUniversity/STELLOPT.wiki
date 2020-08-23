@@ -1,17 +1,12 @@
 The REGGOIL_STELL branch of the REGCOIL code has been incorporated in the the STELLOPTV2 optimizer.
 
-***
+* Compiling
+# Download REGCOIL using git. Use git to 'checkout' the regcoil_stell branch. Compile code (modify the makefile if req).
+# Download STELLOPT. Use git to 'checkout' the regcoil_updates_2019 branch. Load proper modules and set environment variables. Compile code.
 
-# Compiling
-
-Step 1: Download REGCOIL. Checkout the regcoil_stell branch. Compile code (modify the makefile if req).
-
-Step 2: Download STELLOPT. Checkout the regcoil_updates_2019 branch. Load proper modules and set environment variables. Compile code.
-
-
-# Input Files
-
-* Namelist Entries
+* Optimization Options (Namelist Entires and Input Files)
+# Uniform surface displacement
+# Fourier surface optimization
 
 A number of namelist entries enable various features of the REGCOIL code. These are summarized in Table #?.
 
