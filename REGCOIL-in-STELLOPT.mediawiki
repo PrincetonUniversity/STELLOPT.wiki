@@ -1,6 +1,11 @@
+!THIS PAGE IS UNDER MAINTENANCE!
+
+!THIS PAGE IS UNDER MAINTENANCE!
+
+!THIS PAGE IS UNDER MAINTENANCE!
+
 The REGGOIL_STELL branch of the REGCOIL code has been incorporated in the the STELLOPTV2 optimizer.
 
-!!!THIS PAGE IS UNDER MAINTENTANCE!!!
 
 * Compiling
 # Download REGCOIL using git. Use git to 'checkout' the regcoil_stell branch. Compile code (modify the makefile if req).
