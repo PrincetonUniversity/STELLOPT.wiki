@@ -1,5 +1,7 @@
 The REGGOIL_STELL branch of the REGCOIL code has been incorporated in the the STELLOPTV2 optimizer.
 
+!!!THIS PAGE IS UNDER MAINTENTANCE!!!
+
 * Compiling
 # Download REGCOIL using git. Use git to 'checkout' the regcoil_stell branch. Compile code (modify the makefile if req).
 # Download STELLOPT. Use git to 'checkout' the regcoil_updates_2019 branch. Load proper modules and set environment variables. Compile code.
