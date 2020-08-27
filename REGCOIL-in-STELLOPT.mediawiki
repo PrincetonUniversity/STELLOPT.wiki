@@ -259,6 +259,8 @@ Depending on the regcoil options chosen, different output files may be generated
 
 # Winding surface + Ballooning stability Simultaneous Search
 
+
+
 * References
 # REGCOIL
 # BOOTSJ
