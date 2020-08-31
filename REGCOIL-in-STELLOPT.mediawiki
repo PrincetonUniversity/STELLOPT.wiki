@@ -1,21 +1,14 @@
-!THIS PAGE IS UNDER MAINTENANCE!
-
-!THIS PAGE IS UNDER MAINTENANCE!
-
-!THIS PAGE IS UNDER MAINTENANCE!
-
 The REGGOIL_STELL branch of the REGCOIL code has been incorporated in the the STELLOPTV2 optimizer.
 
-
 * Compiling
-# Download REGCOIL using git. Use git to 'checkout' the regcoil_stell branch. Compile code (modify the makefile if req).
+## Download REGCOIL using git. Use git to 'checkout' the regcoil_stell branch. Compile code (modify the makefile if req).
   git clone https://github.com/landreman/regcoil.git
   cd regcoil
   git checkout REGCOIL_STELL
   <edit makefiles if necessary>
   make
 
-# Download STELLOPT. Use git to 'checkout' the regcoil_updates_2019 branch. Load proper modules and set environment variables. Compile code.
+## Download STELLOPT. Use git to 'checkout' the regcoil_updates_2019 branch. Load proper modules and set environment variables. Compile code.
 
   git clone https://github.com/PrincetonUniversity/STELLOPT.git
   cd STELLOPT
@@ -24,7 +17,7 @@ The REGGOIL_STELL branch of the REGCOIL code has been incorporated in the the ST
   ./build_all
 
 * Optimization Options (Namelist Entires and Input Files)
-# Uniform surface displacement
+## Uniform surface displacement
 The following example is included in the STELLOPT git repository.  See the folder located st STELLOPT/BENCHMARKS/STELLOPT_TEST/REGCOIL/UNIFORM
 
   !-----------------------------------------------------------------------
@@ -63,7 +56,7 @@ The following example is included in the STELLOPT git repository.  See the folde
 
 The 'load_bnorm' flag can be set to .true. if a finite beta equilibrium is available.
 
-# Fourier surface optimization
+## Fourier surface optimization
 The following example is included in the STELLOPT git repository.  See the folder located st STELLOPT/BENCHMARKS/STELLOPT_TEST/REGCOIL/FOURIER_WINDING_SURFACE
 
   &INDATA
