@@ -2,6 +2,16 @@
 
 The FAMUS code can be used as a cost function target.  The quantities that describe the dipole mounting surface can also be adjusted by the optimizer (or an ancillary code), but, generally, these will be left as-is during the optimization procedure.
 
+* Compiling
+The FAMUS features are only available in certain branches of STELLOPT and FOCUS. After cloning STELLOPT, use git to checkout the FAMUS branch:
+ git checkout -b feature/famus_03
+
+In the FOCUS source code, use git to checkout the STELLOPT-aware branch:
+ git checkout -b dipole_stellopt_2
+
+An example of stellopt calling the famus code is given in the BENCHMARKS directory at:
+ STELLOPT/BENCHMARKS/STELLOPT_TEST/FAMUS_ATTEMPTS/DEMO1
+
 The new OPTIMUM namelist entries are:
 
  famusin_filename = 'ellipse_reg128_P64_T64.input'
