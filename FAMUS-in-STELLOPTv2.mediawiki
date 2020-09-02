@@ -1,5 +1,3 @@
-!!! Under development !!!
-
 The FAMUS code can be used as a cost function target.  The quantities that describe the dipole mounting surface can also be adjusted by the optimizer (or an ancillary code), but, generally, these will be left as-is during the optimization procedure.
 
 * Compiling
