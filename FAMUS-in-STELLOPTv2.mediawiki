@@ -4,7 +4,7 @@ The FAMUS code can be used as a cost function target.  The quantities that descr
 
 * Compiling
 The FAMUS features are only available in certain branches of STELLOPT and FOCUS. After cloning STELLOPT, use git to checkout the FAMUS branch:
-git checkout -b feature/famus_03
+ git checkout -b feature/famus_03
 
 In the FOCUS source code, use git to checkout the STELLOPT-aware branch:
  git checkout -b dipole_stellopt_2
